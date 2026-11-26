@@ -1,0 +1,323 @@
+{
+  "name": "zovo-dockerfile-analyzer",
+  "displayName": "Dockerfile Security & Layers",
+  "description": "Inspect Dockerfile and Containerfile files in VS Code: multi-stage graph, layer cache-invalidation checks and security findings, offline.",
+  "version": "0.1.0",
+  "publisher": "zovo",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/dockerfile-analyzer-vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/theluckystrike/dockerfile-analyzer-vscode/issues"
+  },
+  "homepage": "https://github.com/theluckystrike/dockerfile-analyzer-vscode#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "dockerfile",
+    "docker",
+    "containerfile",
+    "containers",
+    "security",
+    "layers",
+    "cache",
+    "devops"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onUri",
+    "onCustomEditor:zovo-dockerfile.viewer"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "zovo-dockerfile.viewer",
+        "displayName": "Dockerfile Security & Layers",
+        "selector": [
+          {
+            "filenamePattern": "Dockerfile"
+          },
+          {
+            "filenamePattern": "*.Dockerfile"
+          },
+          {
+            "filenamePattern": "Dockerfile.*"
+          },
+          {
+            "filenamePattern": "Containerfile"
+          },
+          {
+            "filenamePattern": "*.Containerfile"
+          }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "zovoDocker.openWith",
+        "title": "Open in Dockerfile Security & Layers",
+        "category": "Dockerfile Security & Layers",
+        "icon": "$(layers)"
+      },
+      {
+        "command": "zovoDocker.openSample",
+        "title": "Open the Sample Dockerfile",
+        "category": "Dockerfile Security & Layers"
+      },
+      {
+        "command": "zovoDocker.openWalkthrough",
+        "title": "Get Started",
+        "category": "Dockerfile Security & Layers"
+      },
+      {
+        "command": "zovoDocker.moreViewers",
+        "title": "More free tools by Zovo",
+        "category": "Dockerfile Security & Layers"
+      },
+      {
+        "command": "zovoDocker.supportDeveloper",
+        "title": "Support the developer",
+        "category": "Dockerfile Security & Layers"
+      },
+      {
+        "command": "zovoDocker.auditDockerfile",
+        "title": "Audit Dockerfile security and layer cache (Pro, 1 free try)",
+        "category": "Dockerfile Security & Layers"
+      },
+      {
+        "command": "zovoDocker.diffDockerfiles",
+        "title": "Compare two Dockerfiles (Pro, 1 free try)",
+        "category": "Dockerfile Security & Layers"
+      },
+      {
+        "command": "zovoDocker.exportBuildReport",
+        "title": "Export Dockerfile stages and inventory (Pro, 1 free try)",
+        "category": "Dockerfile Security & Layers"
+      },
+      {
+        "command": "zovoDocker.zovoPro.auditDockerfile",
+        "title": "Zovo Pro: Audit Dockerfile security and layer cache"
+      },
+      {
+        "command": "zovoDocker.zovoPro.diffDockerfiles",
+        "title": "Zovo Pro: Compare two Dockerfiles"
+      },
+      {
+        "command": "zovoDocker.zovoPro.exportBuildReport",
+        "title": "Zovo Pro: Export Dockerfile stages and inventory"
+      },
+      {
+        "command": "zovoDocker.zovoTitle.auditDockerfile",
+        "title": "Zovo Pro: Audit Dockerfile security and layer cache"
+      },
+      {
+        "command": "zovoDocker.zovoTitle.diffDockerfiles",
+        "title": "Zovo Pro: Compare two Dockerfiles"
+      },
+      {
+        "command": "zovoDocker.zovoTitle.exportBuildReport",
+        "title": "Zovo Pro: Export Dockerfile stages and inventory"
+      },
+      {
+        "command": "zovoDocker.getPro",
+        "title": "Get Zovo Pro (USD 19 once, all Zovo extensions)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoDocker.payWithPayPal",
+        "title": "Pay for Zovo Pro with PayPal (USD 19, team of 5 USD 59)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoDocker.unlockWithSponsors",
+        "title": "I already paid: unlock with GitHub Sponsors",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoDocker.enterLicenseKey",
+        "title": "Enter Zovo Pro license key",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoDocker.removeLicense",
+        "title": "Remove Zovo Pro from this editor",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoDocker.payByCard",
+        "title": "Pay for Zovo Pro by card (USD 19)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoDocker.enterKey",
+        "title": "Enter a key",
+        "category": "Zovo Pro"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "zovoDocker.zovoTitle.auditDockerfile",
+          "when": "activeCustomEditorId == 'zovo-dockerfile.viewer' && config.zovoDocker.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoDocker.zovoTitle.diffDockerfiles",
+          "when": "activeCustomEditorId == 'zovo-dockerfile.viewer' && config.zovoDocker.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoDocker.zovoTitle.exportBuildReport",
+          "when": "activeCustomEditorId == 'zovo-dockerfile.viewer' && config.zovoDocker.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "zovoDocker.openWith",
+          "when": "resourceFilename =~ /(^(Dockerfile|Containerfile)(\\..+)?$|\\.(Dockerfile|Containerfile)$)/i && !explorerResourceIsFolder",
+          "group": "navigation@9"
+        },
+        {
+          "command": "zovoDocker.zovoPro.auditDockerfile",
+          "when": "resourceFilename =~ /(^(Dockerfile|Containerfile)(\\..+)?$|\\.(Dockerfile|Containerfile)$)/i && !explorerResourceIsFolder && config.zovoDocker.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoDocker.zovoPro.diffDockerfiles",
+          "when": "resourceFilename =~ /(^(Dockerfile|Containerfile)(\\..+)?$|\\.(Dockerfile|Containerfile)$)/i && !explorerResourceIsFolder && config.zovoDocker.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoDocker.zovoPro.exportBuildReport",
+          "when": "resourceFilename =~ /(^(Dockerfile|Containerfile)(\\..+)?$|\\.(Dockerfile|Containerfile)$)/i && !explorerResourceIsFolder && config.zovoDocker.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "zovoDocker.auditDockerfile",
+          "when": "config.zovoDocker.showProTools"
+        },
+        {
+          "command": "zovoDocker.diffDockerfiles",
+          "when": "config.zovoDocker.showProTools"
+        },
+        {
+          "command": "zovoDocker.exportBuildReport",
+          "when": "config.zovoDocker.showProTools"
+        },
+        {
+          "command": "zovoDocker.zovoPro.auditDockerfile",
+          "when": "false"
+        },
+        {
+          "command": "zovoDocker.zovoPro.diffDockerfiles",
+          "when": "false"
+        },
+        {
+          "command": "zovoDocker.zovoPro.exportBuildReport",
+          "when": "false"
+        },
+        {
+          "command": "zovoDocker.zovoTitle.auditDockerfile",
+          "when": "false"
+        },
+        {
+          "command": "zovoDocker.zovoTitle.diffDockerfiles",
+          "when": "false"
+        },
+        {
+          "command": "zovoDocker.zovoTitle.exportBuildReport",
+          "when": "false"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Dockerfile Security & Layers",
+      "properties": {
+        "zovoDocker.maxFileMB": {
+          "type": "number",
+          "default": 8,
+          "minimum": 1,
+          "maximum": 64,
+          "description": "Files up to this size open in Dockerfile Security & Layers."
+        },
+        "zovoDocker.pageSize": {
+          "type": "number",
+          "default": 100,
+          "minimum": 20,
+          "maximum": 500,
+          "description": "Instructions shown on one page of the instruction table."
+        },
+        "zovoDocker.showProTools": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Zovo Pro tools (security audit, Dockerfile diff and build report export) in the Command Palette, the Explorer menu, the editor title menu and the viewer toolbar. Everything free stays visible."
+        },
+        "zovoDocker.askForRating": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask once for a store rating after 3 Dockerfiles open without an error across 2 days. Choosing No thanks never asks again. Nothing is sent anywhere."
+        },
+        "zovoDocker.showSupportLinks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the small Rate, More free tools and Zovo Pro links at the bottom of the viewer. Nothing is sent anywhere."
+        },
+        "zovo.dockeran.trial.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the 7-day Zovo Pro trial button in the Pro panel."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "zovoDocker.start",
+        "title": "Get started with Dockerfile Security & Layers",
+        "description": "Inspect Dockerfile and Containerfile files in VS Code: multi-stage build graph, layer cache-invalidation checks and security findings, offline.",
+        "steps": [
+          {
+            "id": "open",
+            "title": "Open a Dockerfile or Containerfile",
+            "description": "Click any Dockerfile, *.Dockerfile, Dockerfile.* or Containerfile in the Explorer, or run Open in Dockerfile Security & Layers.\n[Open the sample Dockerfile](command:zovoDocker.openSample)",
+            "media": {
+              "image": "images/screenshot.png",
+              "altText": "A multi-stage Dockerfile open in the inspector showing build stages, layer cache warnings and security findings."
+            },
+            "completionEvents": [
+              "onCommand:zovoDocker.openSample"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node scripts/test.js",
+    "package": "npx -y @vscode/vsce@3 package --no-dependencies"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=679878"
+  }
+}
