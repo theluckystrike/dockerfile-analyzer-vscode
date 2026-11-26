@@ -4,1357 +4,1357 @@ TAP version 13
 # Subtest: parseBaseImage extracts repo, tag and digest
 ok 1 - parseBaseImage extracts repo, tag and digest
   ---
-  duration_ms: 1.937375
+  duration_ms: 1.451042
   type: 'test'
   ...
 # Subtest: parses sample multi-stage Dockerfile with security and cache-invalidation findings
 ok 2 - parses sample multi-stage Dockerfile with security and cache-invalidation findings
   ---
-  duration_ms: 3.474875
+  duration_ms: 2.45625
   type: 'test'
   ...
 # Subtest: detects ADD remote URL and passes clean hardened Dockerfile
 ok 3 - detects ADD remote URL and passes clean hardened Dockerfile
   ---
-  duration_ms: 0.347584
+  duration_ms: 0.186959
   type: 'test'
   ...
 # Subtest: DockerfileViewModel filters by layers, errors and text
 ok 4 - DockerfileViewModel filters by layers, errors and text
   ---
-  duration_ms: 0.464958
+  duration_ms: 0.375667
   type: 'test'
   ...
 # Subtest: Pro report builders output audit, diff, CSV and build report Markdown
 ok 5 - Pro report builders output audit, diff, CSV and build report Markdown
   ---
-  duration_ms: 0.711791
+  duration_ms: 1.064042
   type: 'test'
   ...
 # Subtest: editorHtml enforces strict CSP with nonce and no unsafe-inline
 ok 6 - editorHtml enforces strict CSP with nonce and no unsafe-inline
   ---
-  duration_ms: 1.4755
+  duration_ms: 0.212958
   type: 'test'
   ...
 # Subtest: XSELL2 1: the list excludes self and non-zovo ids, and reads name and Pro prefix from package.json
 ok 7 - XSELL2 1: the list excludes self and non-zovo ids, and reads name and Pro prefix from package.json
   ---
-  duration_ms: 2.049083
+  duration_ms: 0.929625
   type: 'test'
   ...
 # Subtest: XSELL2 2: no "already have" line when no other Zovo tool with Pro is installed
 ok 8 - XSELL2 2: no "already have" line when no other Zovo tool with Pro is installed
   ---
-  duration_ms: 10.570709
+  duration_ms: 9.375125
   type: 'test'
   ...
 # Subtest: XSELL2 3: at most 3 names, then "and N more"
 ok 9 - XSELL2 3: at most 3 names, then "and N more"
   ---
-  duration_ms: 0.666167
+  duration_ms: 0.921625
   type: 'test'
   ...
 # Subtest: XSELL2 4: carry-over runs once, only after an unlock, never at activation; "Not now" is final
 ok 10 - XSELL2 4: carry-over runs once, only after an unlock, never at activation; "Not now" is final
   ---
-  duration_ms: 18.641542
+  duration_ms: 16.514791
   type: 'test'
   ...
 # Subtest: XSELL2 5: a carried key that fails verification falls back to the input box
 ok 11 - XSELL2 5: a carried key that fails verification falls back to the input box
   ---
-  duration_ms: 5.259875
+  duration_ms: 6.4555
   type: 'test'
   ...
 # Subtest: XSELL2 6: a tool that is already Pro returns without UI
 ok 12 - XSELL2 6: a tool that is already Pro returns without UI
   ---
-  duration_ms: 1.275875
+  duration_ms: 1.511792
   type: 'test'
   ...
 # Subtest: pro.json: a key unlock writes the key (mode 600, folder 700, no token); a second extension is Pro at activation
 ok 13 - pro.json: a key unlock writes the key (mode 600, folder 700, no token); a second extension is Pro at activation
   ---
-  duration_ms: 6.930709
+  duration_ms: 4.218792
   type: 'test'
   ...
 # Subtest: pro.json: a Sponsors unlock writes login, tier and date only; lifetime counts, notemods tiers never
 ok 14 - pro.json: a Sponsors unlock writes login, tier and date only; lifetime counts, notemods tiers never
   ---
-  duration_ms: 6.905583
+  duration_ms: 4.069833
   type: 'test'
   ...
 # Subtest: pro.json: a key with a bad signature, a test-mode key or another product never unlocks
 ok 15 - pro.json: a key with a bad signature, a test-mode key or another product never unlocks
   ---
-  duration_ms: 6.450125
+  duration_ms: 3.903041
   type: 'test'
   ...
 # Subtest: pro.json: picked up on the next Pro click and on window focus without a restart; Remove clears it
 ok 16 - pro.json: picked up on the next Pro click and on window focus without a restart; Remove clears it
   ---
-  duration_ms: 11.709458
+  duration_ms: 7.550292
   type: 'test'
   ...
 # Subtest: pro.json is off for unit tests and fakes unless a path is given (never the real home folder)
 ok 17 - pro.json is off for unit tests and fakes unless a path is given (never the real home folder)
   ---
-  duration_ms: 0.265416
+  duration_ms: 0.1855
   type: 'test'
   ...
 # Subtest: refund line hidden while refund_days is empty, shown with the owner value
 ok 18 - refund line hidden while refund_days is empty, shown with the owner value
   ---
-  duration_ms: 1.090667
+  duration_ms: 0.300959
   type: 'test'
   ...
 # Subtest: Gumroad hidden while gumroad_pro is empty: no rail, no button, no command, no request, key link ignored
 ok 19 - Gumroad hidden while gumroad_pro is empty: no rail, no button, no command, no request, key link ignored
   ---
-  duration_ms: 3.576375
+  duration_ms: 1.796458
   type: 'test'
   ...
 # Subtest: button order and the "I already paid" pick (EXEC14), every Pro link opens the tier
 ok 20 - button order and the "I already paid" pick (EXEC14), every Pro link opens the tier
   ---
-  duration_ms: 0.95675
+  duration_ms: 0.671958
   type: 'test'
   ...
 # Subtest: palette: 5 commands, category "Zovo Pro", the same titles in every product
 ok 21 - palette: 5 commands, category "Zovo Pro", the same titles in every product
   ---
-  duration_ms: 0.157625
+  duration_ms: 0.143166
   type: 'test'
   ...
 # Subtest: evaluate: a good purchase, team quantity, refund, chargeback, dispute, ended, wrong product, unknown key
 ok 22 - evaluate: a good purchase, team quantity, refund, chargeback, dispute, ended, wrong product, unknown key
   ---
-  duration_ms: 2.046083
+  duration_ms: 1.266375
   type: 'test'
   ...
 # Subtest: evaluate: errors are never final (offline, 5xx, 429, junk)
 ok 23 - evaluate: errors are never final (offline, 5xx, 429, junk)
   ---
-  duration_ms: 0.162583
+  duration_ms: 0.130375
   type: 'test'
   ...
 # Subtest: key format: 4 groups of 8 hex digits, spaces and quotes removed
 ok 24 - key format: 4 groups of 8 hex digits, spaces and quotes removed
   ---
-  duration_ms: 0.152583
+  duration_ms: 0.140584
   type: 'test'
   ...
 # Subtest: unlock: one POST to the verify endpoint with product_id, the key and increment_uses_count=false; Pro is cached
 ok 25 - unlock: one POST to the verify endpoint with product_id, the key and increment_uses_count=false; Pro is cached
   ---
-  duration_ms: 1.122209
+  duration_ms: 0.889042
   type: 'test'
   ...
 # Subtest: the stored record has no email and lives only in SecretStorage; a restart reads it with no network
 ok 26 - the stored record has no email and lives only in SecretStorage; a restart reads it with no network
   ---
-  duration_ms: 0.333625
+  duration_ms: 0.263458
   type: 'test'
   ...
 # Subtest: unlock: wrong key, refund and network error give no Pro and a clear message
 ok 27 - unlock: wrong key, refund and network error give no Pro and a clear message
   ---
-  duration_ms: 0.706625
+  duration_ms: 0.363
   type: 'test'
   ...
 # Subtest: unlock: cancelled input and a malformed key make no request
 ok 28 - unlock: cancelled input and a malformed key make no request
   ---
-  duration_ms: 0.572083
+  duration_ms: 0.240459
   type: 'test'
   ...
 # Subtest: an error at unlock never removes Pro that was granted
 ok 29 - an error at unlock never removes Pro that was granted
   ---
-  duration_ms: 1.188292
+  duration_ms: 1.083709
   type: 'test'
   ...
 # Subtest: 30-day cache: refresh does nothing before day 30, rechecks after, and keeps Pro offline (retry in a day)
 ok 30 - 30-day cache: refresh does nothing before day 30, rechecks after, and keeps Pro offline (retry in a day)
   ---
-  duration_ms: 1.207375
+  duration_ms: 0.736209
   type: 'test'
   ...
 # Subtest: remove clears the key; a damaged record is ignored
 ok 31 - remove clears the key; a damaged record is ignored
   ---
-  duration_ms: 0.691458
+  duration_ms: 0.372
   type: 'test'
   ...
 # Subtest: a slow Gumroad times out as a network error (no Pro, no hang)
 ok 32 - a slow Gumroad times out as a network error (no Pro, no hang)
   ---
-  duration_ms: 51.735709
+  duration_ms: 52.7685
   type: 'test'
   ...
 # Subtest: wired only behind gumroad_pro (EXEC14): index.js loads gumroad.js only when the id is set; gumroad.js talks only to api.gumroad.com
 ok 33 - wired only behind gumroad_pro (EXEC14): index.js loads gumroad.js only when the id is set; gumroad.js talks only to api.gumroad.com
   ---
-  duration_ms: 0.496917
+  duration_ms: 0.4575
   type: 'test'
   ...
 # Subtest: EXEC14 prefill: a Gumroad key from the license link skips the input box, one request
 ok 34 - EXEC14 prefill: a Gumroad key from the license link skips the input box, one request
   ---
-  duration_ms: 0.195375
+  duration_ms: 0.135291
   type: 'test'
   ...
 # Subtest: OFFER module version and exports
 ok 35 - OFFER module version and exports
   ---
-  duration_ms: 1.238583
+  duration_ms: 0.581459
   type: 'test'
   ...
 # Subtest: activate link: a good key turns Pro on with one message, no modal, no error; the key is stored like Enter a key
 ok 36 - activate link: a good key turns Pro on with one message, no modal, no error; the key is stored like Enter a key
   ---
-  duration_ms: 10.16625
+  duration_ms: 6.599417
   type: 'test'
   ...
 # Subtest: activate link: missing, damaged, foreign, test-mode, expired or wrong-sku keys change nothing and show one error
 ok 37 - activate link: missing, damaged, foreign, test-mode, expired or wrong-sku keys change nothing and show one error
   ---
-  duration_ms: 8.848958
+  duration_ms: 3.061334
   type: 'test'
   ...
 # Subtest: activate link: the old /license path still asks first
 ok 38 - activate link: the old /license path still asks first
   ---
-  duration_ms: 0.321958
+  duration_ms: 0.202667
   type: 'test'
   ...
 # Subtest: activate link: other installed Zovo extensions get the existing carry-over offer (one message), the shared file gets the key
 ok 39 - activate link: other installed Zovo extensions get the existing carry-over offer (one message), the shared file gets the key
   ---
-  duration_ms: 10.861292
+  duration_ms: 10.0185
   type: 'test'
   ...
 # Subtest: activate link arriving right after the window regains focus: no "Back from the checkout?" message
 ok 40 - activate link arriving right after the window regains focus: no "Back from the checkout?" message
   ---
-  duration_ms: 93.681375
+  duration_ms: 95.967791
   type: 'test'
   ...
 # Subtest: Pro panel: value line first, the tries of the clicked tool, N of 1 used for the others, seller line last
 ok 41 - Pro panel: value line first, the tries of the clicked tool, N of 1 used for the others, seller line last
   ---
-  duration_ms: 2.059083
+  duration_ms: 1.711958
   type: 'test'
   ...
 # Subtest: Not now: Pro panel only; dismisses cleanly inside the editor without opening external browser; no return message
 ok 42 - Not now: Pro panel only; dismisses cleanly inside the editor without opening external browser; no return message
   ---
-  duration_ms: 0.895083
+  duration_ms: 0.778041
   type: 'test'
   ...
 # Subtest: ?lang=: card and team links to the license Worker carry the VS Code language; Stripe links and odd values do not
 ok 43 - ?lang=: card and team links to the license Worker carry the VS Code language; Stripe links and odd values do not
   ---
-  duration_ms: 0.68775
+  duration_ms: 0.592875
   type: 'test'
   ...
 # Subtest: OFFER keeps the rules: nothing at activation, no network in index.js, no new price
 ok 44 - OFFER keeps the rules: nothing at activation, no network in index.js, no new price
   ---
-  duration_ms: 2.115708
+  duration_ms: 1.62975
   type: 'test'
   ...
 # Subtest: OFFER info tab: Pay by card and Other ways come right after the price, before the tool list (above the fold)
 ok 45 - OFFER info tab: Pay by card and Other ways come right after the price, before the tool list (above the fold)
   ---
-  duration_ms: 0.337042
+  duration_ms: 0.243458
   type: 'test'
   ...
 # Subtest: PROINFO version and surfaces
 ok 46 - PROINFO version and surfaces
   ---
-  duration_ms: 2.082667
+  duration_ms: 1.842625
   type: 'test'
   ...
 # Subtest: refOf: <install id>_<surface>_<listing>, bad listing falls back to the CARD2 tag
 ok 47 - refOf: <install id>_<surface>_<listing>, bad listing falls back to the CARD2 tag
   ---
-  duration_ms: 0.339042
+  duration_ms: 0.334625
   type: 'test'
   ...
 # Subtest: toolsWithTries reads the listing tries store; triesText words
 ok 48 - toolsWithTries reads the listing tries store; triesText words
   ---
-  duration_ms: 0.862042
+  duration_ms: 0.582458
   type: 'test'
   ...
 # Subtest: renderHtml: the facts the buyer needs, two buttons, strict CSP, no remote content, escaped text
 ok 49 - renderHtml: the facts the buyer needs, two buttons, strict CSP, no remote content, escaped text
   ---
-  duration_ms: 0.850042
+  duration_ms: 0.349917
   type: 'test'
   ...
 # Subtest: Get Zovo Pro (palette) opens the info panel first: nothing at activation, no browser, no popup or toast
 ok 50 - Get Zovo Pro (palette) opens the info panel first: nothing at activation, no browser, no popup or toast
   ---
-  duration_ms: 5.984375
+  duration_ms: 4.446333
   type: 'test'
   ...
 # Subtest: Pay by card in the panel opens the Worker link tagged <install id>_<surface>_<listing>_<host>
 ok 51 - Pay by card in the panel opens the Worker link tagged <install id>_<surface>_<listing>_<host>
   ---
-  duration_ms: 3.545333
+  duration_ms: 1.772416
   type: 'test'
   ...
 # Subtest: Other ways: GitHub Sponsors, PayPal, team by card, Enter a key; no single-seat card row
 ok 52 - Other ways: GitHub Sponsors, PayPal, team by card, Enter a key; no single-seat card row
   ---
-  duration_ms: 1.809375
+  duration_ms: 0.859292
   type: 'test'
   ...
 # Subtest: OFFER: the Pro panel card button goes straight to the Worker link with its surface (no info tab)
 ok 53 - OFFER: the Pro panel card button goes straight to the Worker link with its surface (no info tab)
   ---
-  duration_ms: 1.612125
+  duration_ms: 0.606334
   type: 'test'
   ...
 # Subtest: payByCard command stays direct (no panel) and tagged with the listing; enterKey command exists
 ok 54 - payByCard command stays direct (no panel) and tagged with the listing; enterKey command exists
   ---
-  duration_ms: 0.985958
+  duration_ms: 0.62275
   type: 'test'
   ...
 # Subtest: fallbacks: no listing = CARD2 tag; no webview API or proInfo false = CARD2 pick; no card rail = no panel
 ok 55 - fallbacks: no listing = CARD2 tag; no webview API or proInfo false = CARD2 pick; no card rail = no panel
   ---
-  duration_ms: 1.049875
+  duration_ms: 1.10425
   type: 'test'
   ...
 # Subtest: the panel shows the tries left at each open
 ok 56 - the panel shows the tries left at each open
   ---
-  duration_ms: 0.196125
+  duration_ms: 0.261042
   type: 'test'
   ...
 # Subtest: panel language follows vscode.env.language; tool names, lines and the command stay English
 ok 57 - panel language follows vscode.env.language; tool names, lines and the command stay English
   ---
-  duration_ms: 1.682417
+  duration_ms: 0.637834
   type: 'test'
   ...
 # Subtest: CONV8: Get Zovo Pro from the toolbar row and the status bar opens the in-editor Pro panel; no browser before a button
 ok 58 - CONV8: Get Zovo Pro from the toolbar row and the status bar opens the in-editor Pro panel; no browser before a button
   ---
-  duration_ms: 1.5025
+  duration_ms: 0.659917
   type: 'test'
   ...
 # Subtest: CONV2: with a direct Stripe link as card_buy_url the row still opens the info tab (no live Stripe from a click)
 ok 59 - CONV2: with a direct Stripe link as card_buy_url the row still opens the info tab (no live Stripe from a click)
   ---
-  duration_ms: 0.152709
+  duration_ms: 0.114417
   type: 'test'
   ...
 # Subtest: CONV8: the test Worker host also gets the panel; its card button opens the test host /pay/
 ok 60 - CONV8: the test Worker host also gets the panel; its card button opens the test host /pay/
   ---
-  duration_ms: 0.176125
+  duration_ms: 0.1575
   type: 'test'
   ...
 # Subtest: CONV8: the footer link opens the Pro panel, its links tagged _footer_<listing>; palette and title keep the info tab
 ok 61 - CONV8: the footer link opens the Pro panel, its links tagged _footer_<listing>; palette and title keep the info tab
   ---
-  duration_ms: 0.448333
+  duration_ms: 0.416417
   type: 'test'
   ...
 # Subtest: CONV8: { surface: pick, direct: true } (the REACH1 result line) opens the Pro panel, tagged _pick_; plain pick keeps the tab
 ok 62 - CONV8: { surface: pick, direct: true } (the REACH1 result line) opens the Pro panel, tagged _pick_; plain pick keeps the tab
   ---
-  duration_ms: 0.242541
+  duration_ms: 0.23975
   type: 'test'
   ...
 # Subtest: CONV3/CONV6: the Pro panel has "Pay USD 19 by card" first and "See details" second; See details opens the same tagged page
 ok 63 - CONV3/CONV6: the Pro panel has "Pay USD 19 by card" first and "See details" second; See details opens the same tagged page
   ---
-  duration_ms: 0.773625
+  duration_ms: 1.024958
   type: 'test'
   ...
 # Subtest: CONV3: a short panel ({ value }, tools: []) has the value line and no "free try used" lines
 ok 64 - CONV3: a short panel ({ value }, tools: []) has the value line and no "free try used" lines
   ---
-  duration_ms: 0.129125
+  duration_ms: 0.149291
   type: 'test'
   ...
 # Subtest: hostOf: normalizes known IDE schemes and appNames (Cursor, Windsurf, VSCodium, Trae, Antigravity, VS Code, Kiro, Positron) and sanitizes unknowns
 ok 65 - hostOf: normalizes known IDE schemes and appNames (Cursor, Windsurf, VSCodium, Trae, Antigravity, VS Code, Kiro, Positron) and sanitizes unknowns
   ---
-  duration_ms: 0.46025
+  duration_ms: 0.167666
   type: 'test'
   ...
 # Subtest: refOf: 4-segment <id>_<surface>_<listing>_<host> when host is provided, strictly matching /^[A-Za-z0-9_-]{1,199}$/
 ok 66 - refOf: 4-segment <id>_<surface>_<listing>_<host> when host is provided, strictly matching /^[A-Za-z0-9_-]{1,199}$/
   ---
-  duration_ms: 0.2185
+  duration_ms: 0.064208
   type: 'test'
   ...
 # Subtest: cardTag, trustHint, and panel/modal messages use IDE host & appName for Cursor, Windsurf, VSCodium, Trae, Antigravity
 ok 67 - cardTag, trustHint, and panel/modal messages use IDE host & appName for Cursor, Windsurf, VSCodium, Trae, Antigravity
   ---
-  duration_ms: 2.213875
+  duration_ms: 0.853708
   type: 'test'
   ...
 # Subtest: REACH1 tries label reads the existing counter as a remaining count
 ok 68 - REACH1 tries label reads the existing counter as a remaining count
   ---
-  duration_ms: 3.363542
+  duration_ms: 0.760833
   type: 'test'
   ...
 # Subtest: REACH1 card links carry toolbar and context surface tags
 ok 69 - REACH1 card links carry toolbar and context surface tags
   ---
-  duration_ms: 0.916916
+  duration_ms: 0.424042
   type: 'test'
   ...
 # Subtest: REACH1 row hides after close for the rest of the session
 ok 70 - REACH1 row hides after close for the rest of the session
   ---
-  duration_ms: 0.280583
+  duration_ms: 0.124417
   type: 'test'
   ...
 # Subtest: REACH1 emits no row when the listing has no Pro tools
 ok 71 - REACH1 emits no row when the listing has no Pro tools
   ---
-  duration_ms: 0.105542
+  duration_ms: 0.048542
   type: 'test'
   ...
 # Subtest: CONV3 result line: names the tool and the file, USD 19 once, one direct link tagged pick; escapes
 ok 72 - CONV3 result line: names the tool and the file, USD 19 once, one direct link tagged pick; escapes
   ---
-  duration_ms: 0.424292
+  duration_ms: 0.288375
   type: 'test'
   ...
 # Subtest: CONV3 status text: the first tool with a free try left, then "Pro tools"
 ok 73 - CONV3 status text: the first tool with a free try left, then "Pro tools"
   ---
-  duration_ms: 0.120959
+  duration_ms: 0.067958
   type: 'test'
   ...
 # Subtest: CONV3 value line (the Hex 0.3.14 panel copy) and file names
 ok 74 - CONV3 value line (the Hex 0.3.14 panel copy) and file names
   ---
-  duration_ms: 1.335875
+  duration_ms: 1.492833
   type: 'test'
   ...
 # Subtest: CONV3 used tracker: a drop in tries left gives one note with the file; the file name is kept for the panel
 ok 75 - CONV3 used tracker: a drop in tries left gives one note with the file; the file name is kept for the panel
   ---
-  duration_ms: 7.1135
+  duration_ms: 5.890458
   type: 'test'
   ...
 # Subtest: REACH2 alsoText and paletteTitle
 ok 76 - REACH2 alsoText and paletteTitle
   ---
-  duration_ms: 0.641209
+  duration_ms: 0.428541
   type: 'test'
   ...
 # Subtest: REACH2 createAlsoStatus: one item, the tool command, hidden after the time; no message, no popup
 ok 77 - REACH2 createAlsoStatus: one item, the tool command, hidden after the time; no message, no popup
   ---
-  duration_ms: 1102.192917
+  duration_ms: 1101.474167
   type: 'test'
   ...
 # Subtest: evaluate: the Zovo tier at any time = lifetime; active general monthly >= USD 10 = monthly; else none
 ok 78 - evaluate: the Zovo tier at any time = lifetime; active general monthly >= USD 10 = monthly; else none
   ---
-  duration_ms: 1.200625
+  duration_ms: 2.126167
   type: 'test'
   ...
 # Subtest: evaluate: notemods-only buyer is NOT Pro, whatever the amount or count
 ok 79 - evaluate: notemods-only buyer is NOT Pro, whatever the amount or count
   ---
-  duration_ms: 0.284125
+  duration_ms: 0.303792
   type: 'test'
   ...
 # Subtest: evaluate: the notemods tiers never count, even if a list names them by mistake
 ok 80 - evaluate: the notemods tiers never count, even if a list names them by mistake
   ---
-  duration_ms: 0.155833
+  duration_ms: 0.155458
   type: 'test'
   ...
 # Subtest: evaluate: only my own payments to theluckystrike count
 ok 81 - evaluate: only my own payments to theluckystrike count
   ---
-  duration_ms: 0.619417
+  duration_ms: 0.275292
   type: 'test'
   ...
 # Subtest: evaluate: a refund of the Zovo tier takes it back; a later purchase gives it again
 ok 82 - evaluate: a refund of the Zovo tier takes it back; a later purchase gives it again
   ---
-  duration_ms: 0.275334
+  duration_ms: 0.17925
   type: 'test'
   ...
 # Subtest: evaluate: TIER_CHANGE to the Zovo tier counts; reason data
 ok 83 - evaluate: TIER_CHANGE to the Zovo tier counts; reason data
   ---
-  duration_ms: 0.158042
+  duration_ms: 0.123833
   type: 'test'
   ...
 # Subtest: constants: tiers from the brief, notemods excluded, no total rule
 ok 84 - constants: tiers from the brief, notemods excluded, no total rule
   ---
-  duration_ms: 4.215708
+  duration_ms: 1.00625
   type: 'test'
   ...
 # Subtest: ZOVO_TIER_DB_ID is the number inside the tier node id
 ok 85 - ZOVO_TIER_DB_ID is the number inside the tier node id
   ---
-  duration_ms: 0.18725
+  duration_ms: 0.174583
   type: 'test'
   ...
 # Subtest: nextRecord: errors keep the cache; lifetime never goes down
 ok 86 - nextRecord: errors keep the cache; lifetime never goes down
   ---
-  duration_ms: 0.642958
+  duration_ms: 0.494167
   type: 'test'
   ...
 # Subtest: parseRecord: damaged cache is ignored
 ok 87 - parseRecord: damaged cache is ignored
   ---
-  duration_ms: 0.716334
+  duration_ms: 0.364167
   type: 'test'
   ...
 # Subtest: Zovo tier buyer: Pro for life, every Zovo sku
 ok 88 - Zovo tier buyer: Pro for life, every Zovo sku
   ---
-  duration_ms: 1.665917
+  duration_ms: 0.878625
   type: 'test'
   ...
 # Subtest: Zovo tier bought months ago (sponsorship inactive, later a notemods purchase): Pro for life
 ok 89 - Zovo tier bought months ago (sponsorship inactive, later a notemods purchase): Pro for life
   ---
-  duration_ms: 0.298167
+  duration_ms: 0.139167
   type: 'test'
   ...
 # Subtest: notemods-only buyer ($15 one time): NOT Pro, told which tier is Zovo Pro
 ok 90 - notemods-only buyer ($15 one time): NOT Pro, told which tier is Zovo Pro
   ---
-  duration_ms: 0.314417
+  duration_ms: 0.142458
   type: 'test'
   ...
 # Subtest: notemods monthly sponsor ($5 a month, active): NOT Pro
 ok 91 - notemods monthly sponsor ($5 a month, active): NOT Pro
   ---
-  duration_ms: 0.215541
+  duration_ms: 0.090875
   type: 'test'
   ...
 # Subtest: notemods buyer who paid USD 45 in total: still NOT Pro (no total rule)
 ok 92 - notemods buyer who paid USD 45 in total: still NOT Pro (no total rule)
   ---
-  duration_ms: 0.219625
+  duration_ms: 0.092042
   type: 'test'
   ...
 # Subtest: active general monthly sponsor (USD 10 or more): Pro for 30 days, recheck date set
 ok 93 - active general monthly sponsor (USD 10 or more): Pro for 30 days, recheck date set
   ---
-  duration_ms: 0.35175
+  duration_ms: 0.161209
   type: 'test'
   ...
 # Subtest: ended general monthly sponsorship: no Pro, reason other-tier
 ok 94 - ended general monthly sponsorship: no Pro, reason other-tier
   ---
-  duration_ms: 0.212708
+  duration_ms: 0.08475
   type: 'test'
   ...
 # Subtest: not a sponsor: no Pro, message points to the USD 19 tier
 ok 95 - not a sponsor: no Pro, message points to the USD 19 tier
   ---
-  duration_ms: 0.243334
+  duration_ms: 0.111167
   type: 'test'
   ...
 # Subtest: the owner account (others bought from it) is not Pro
 ok 96 - the owner account (others bought from it) is not Pro
   ---
-  duration_ms: 0.821125
+  duration_ms: 0.440917
   type: 'test'
   ...
 # Subtest: a cached v1 record (old total rule) is ignored and deleted at start
 ok 97 - a cached v1 record (old total rule) is ignored and deleted at start
   ---
-  duration_ms: 0.238792
+  duration_ms: 0.098667
   type: 'test'
   ...
 # Subtest: network error on unlock keeps the cached Pro (never lock a paid user out)
 ok 98 - network error on unlock keeps the cached Pro (never lock a paid user out)
   ---
-  duration_ms: 0.5505
+  duration_ms: 0.219084
   type: 'test'
   ...
 # Subtest: network error with no cache: no Pro, nothing stored, nothing thrown
 ok 99 - network error with no cache: no Pro, nothing stored, nothing thrown
   ---
-  duration_ms: 0.235708
+  duration_ms: 0.09125
   type: 'test'
   ...
 # Subtest: restart offline: Pro comes from SecretStorage with no network and no sign-in
 ok 100 - restart offline: Pro comes from SecretStorage with no network and no sign-in
   ---
-  duration_ms: 0.3785
+  duration_ms: 0.146208
   type: 'test'
   ...
 # Subtest: isPro and refresh never show a sign-in; only unlock uses createIfNone
 ok 101 - isPro and refresh never show a sign-in; only unlock uses createIfNone
   ---
-  duration_ms: 0.587041
+  duration_ms: 0.234208
   type: 'test'
   ...
 # Subtest: monthly: no recheck before 30 days
 ok 102 - monthly: no recheck before 30 days
   ---
-  duration_ms: 0.766875
+  duration_ms: 0.812625
   type: 'test'
   ...
 # Subtest: monthly recheck after 30 days: still active extends 30 days, silently
 ok 103 - monthly recheck after 30 days: still active extends 30 days, silently
   ---
-  duration_ms: 0.273083
+  duration_ms: 0.56475
   type: 'test'
   ...
 # Subtest: monthly recheck: the sponsor bought the Zovo tier meanwhile = lifetime
 ok 104 - monthly recheck: the sponsor bought the Zovo tier meanwhile = lifetime
   ---
-  duration_ms: 0.131958
+  duration_ms: 0.159791
   type: 'test'
   ...
 # Subtest: monthly recheck: moved from USD 10 a month to the notemods USD 5 tier = Pro ends
 ok 105 - monthly recheck: moved from USD 10 a month to the notemods USD 5 tier = Pro ends
   ---
-  duration_ms: 0.109875
+  duration_ms: 0.116167
   type: 'test'
   ...
 # Subtest: monthly recheck: network error keeps Pro and waits a day before the next try
 ok 106 - monthly recheck: network error keeps Pro and waits a day before the next try
   ---
-  duration_ms: 0.469333
+  duration_ms: 0.4035
   type: 'test'
   ...
 # Subtest: monthly recheck: no silent session keeps Pro, no network
 ok 107 - monthly recheck: no silent session keeps Pro, no network
   ---
-  duration_ms: 0.308416
+  duration_ms: 0.265208
   type: 'test'
   ...
 # Subtest: monthly recheck: GitHub says the same account stopped and never bought the Zovo tier: Pro ends
 ok 108 - monthly recheck: GitHub says the same account stopped and never bought the Zovo tier: Pro ends
   ---
-  duration_ms: 0.390417
+  duration_ms: 0.319625
   type: 'test'
   ...
 # Subtest: unlock with another, non-sponsor GitHub account does not remove lifetime Pro
 ok 109 - unlock with another, non-sponsor GitHub account does not remove lifetime Pro
   ---
-  duration_ms: 0.28375
+  duration_ms: 0.119708
   type: 'test'
   ...
 # Subtest: sign-in cancelled: no network, nothing changes
 ok 110 - sign-in cancelled: no network, nothing changes
   ---
-  duration_ms: 0.20625
+  duration_ms: 0.073208
   type: 'test'
   ...
 # Subtest: 401 asks VS Code once for a new session, then reports auth
 ok 111 - 401 asks VS Code once for a new session, then reports auth
   ---
-  duration_ms: 0.359041
+  duration_ms: 0.103792
   type: 'test'
   ...
 # Subtest: 401 then a fresh token that works: unlocked
 ok 112 - 401 then a fresh token that works: unlocked
   ---
-  duration_ms: 0.244958
+  duration_ms: 0.080416
   type: 'test'
   ...
 # Subtest: INSUFFICIENT_SCOPES is reported as scope
 ok 113 - INSUFFICIENT_SCOPES is reported as scope
   ---
-  duration_ms: 0.256083
+  duration_ms: 0.09525
   type: 'test'
   ...
 # Subtest: rate limit, 5xx, bad JSON, wrong shape: no Pro change, no throw
 ok 114 - rate limit, 5xx, bad JSON, wrong shape: no Pro change, no throw
   ---
-  duration_ms: 0.564125
+  duration_ms: 0.235875
   type: 'test'
   ...
 # Subtest: partial GraphQL error (user field failed) still uses the history
 ok 115 - partial GraphQL error (user field failed) still uses the history
   ---
-  duration_ms: 0.1995
+  duration_ms: 0.079291
   type: 'test'
   ...
 # Subtest: GitHub refuses the history (data null): one fallback request for the current sponsorship
 ok 116 - GitHub refuses the history (data null): one fallback request for the current sponsorship
   ---
-  duration_ms: 0.321209
+  duration_ms: 0.134834
   type: 'test'
   ...
 # Subtest: fallback also refused: bad-response, nothing stored
 ok 117 - fallback also refused: bad-response, nothing stored
   ---
-  duration_ms: 0.24225
+  duration_ms: 0.091166
   type: 'test'
   ...
 # Subtest: fallback with a notemods-only current tier: NOT Pro
 ok 118 - fallback with a notemods-only current tier: NOT Pro
   ---
-  duration_ms: 0.212959
+  duration_ms: 0.080083
   type: 'test'
   ...
 # Subtest: long history: next pages only until the Zovo tier is found, at most MAX_PAGES
 ok 119 - long history: next pages only until the Zovo tier is found, at most MAX_PAGES
   ---
-  duration_ms: 0.591375
+  duration_ms: 0.240125
   type: 'test'
   ...
 # Subtest: a lifetime answer on page 1 makes no second request
 ok 120 - a lifetime answer on page 1 makes no second request
   ---
-  duration_ms: 0.2485
+  duration_ms: 0.069917
   type: 'test'
   ...
 # Subtest: a failed next page keeps the first answer (no throw)
 ok 121 - a failed next page keeps the first answer (no throw)
   ---
-  duration_ms: 0.149334
+  duration_ms: 0.096167
   type: 'test'
   ...
 # Subtest: timeout counts as a network error
 ok 122 - timeout counts as a network error
   ---
-  duration_ms: 31.676417
+  duration_ms: 31.919709
   type: 'test'
   ...
 # Subtest: the one request: POST api.github.com/graphql with the token and theluckystrike, nothing else
 ok 123 - the one request: POST api.github.com/graphql with the token and theluckystrike, nothing else
   ---
-  duration_ms: 0.243291
+  duration_ms: 0.221417
   type: 'test'
   ...
 # Subtest: the token is never stored
 ok 124 - the token is never stored
   ---
-  duration_ms: 0.219083
+  duration_ms: 0.088333
   type: 'test'
   ...
 # Subtest: keychain not readable: the globalState copy keeps Pro
 ok 125 - keychain not readable: the globalState copy keeps Pro
   ---
-  duration_ms: 0.119917
+  duration_ms: 0.107209
   type: 'test'
   ...
 # Subtest: remove() clears both stores and fires the change
 ok 126 - remove() clears both stores and fires the change
   ---
-  duration_ms: 0.097875
+  duration_ms: 0.088792
   type: 'test'
   ...
 # Subtest: isPro needs a sku string
 ok 127 - isPro needs a sku string
   ---
-  duration_ms: 0.05175
+  duration_ms: 0.050334
   type: 'test'
   ...
 # Subtest: source: no telemetry, only the GitHub GraphQL URL and the Sponsors page
 ok 128 - source: no telemetry, only the GitHub GraphQL URL and the Sponsors page
   ---
-  duration_ms: 0.259666
+  duration_ms: 0.212208
   type: 'test'
   ...
 # Subtest: valid lifetime key
 ok 129 - valid lifetime key
   ---
-  duration_ms: 4.434708
+  duration_ms: 4.003458
   type: 'test'
   ...
 # Subtest: copy noise is tolerated: spaces, line breaks, quotes
 ok 130 - copy noise is tolerated: spaces, line breaks, quotes
   ---
-  duration_ms: 0.885042
+  duration_ms: 0.75125
   type: 'test'
   ...
 # Subtest: tampered payload fails the signature
 ok 131 - tampered payload fails the signature
   ---
-  duration_ms: 0.718375
+  duration_ms: 0.522375
   type: 'test'
   ...
 # Subtest: tampered signature or other signer fails
 ok 132 - tampered signature or other signer fails
   ---
-  duration_ms: 0.538416
+  duration_ms: 0.511291
   type: 'test'
   ...
 # Subtest: wrong sku is refused; bundle sku unlocks all
 ok 133 - wrong sku is refused; bundle sku unlocks all
   ---
-  duration_ms: 0.536417
+  duration_ms: 0.5285
   type: 'test'
   ...
 # Subtest: yearly key: valid through the exp day (UTC), expired after
 ok 134 - yearly key: valid through the exp day (UTC), expired after
   ---
-  duration_ms: 0.6225
+  duration_ms: 0.404417
   type: 'test'
   ...
 # Subtest: test-mode key refused unless allowTest
 ok 135 - test-mode key refused unless allowTest
   ---
-  duration_ms: 0.677291
+  duration_ms: 0.309167
   type: 'test'
   ...
 # Subtest: garbage and wrong versions
 ok 136 - garbage and wrong versions
   ---
-  duration_ms: 0.641834
+  duration_ms: 0.555042
   type: 'test'
   ...
 # Subtest: embedded public key is a real Ed25519 SPKI key (not the placeholder)
 ok 137 - embedded public key is a real Ed25519 SPKI key (not the placeholder)
   ---
-  duration_ms: 0.587125
+  duration_ms: 0.363083
   type: 'test'
   ...
 # Subtest: key rail: offline unlock stores in SecretStorage, survives a restart, remove clears
 ok 138 - key rail: offline unlock stores in SecretStorage, survives a restart, remove clears
   ---
-  duration_ms: 1.449708
+  duration_ms: 1.211042
   type: 'test'
   ...
 # Subtest: key rail: wrong sku, tampered, test-mode and cancel return reasons and store nothing
 ok 139 - key rail: wrong sku, tampered, test-mode and cancel return reasons and store nothing
   ---
-  duration_ms: 0.753792
+  duration_ms: 0.693584
   type: 'test'
   ...
 # Subtest: facade: Pro when ANY rail says so; commands registered; change events
 ok 140 - facade: Pro when ANY rail says so; commands registered; change events
   ---
-  duration_ms: 1.458916
+  duration_ms: 1.2365
   type: 'test'
   ...
 # Subtest: facade default rails: Sponsors rail from sponsors.js + key rail; Enter key command unlocks
 ok 141 - facade default rails: Sponsors rail from sponsors.js + key rail; Enter key command unlocks
   ---
-  duration_ms: 2.394583
+  duration_ms: 1.594583
   type: 'test'
   ...
 # Subtest: facade unlock() with no rail id: the "I already paid" quick pick, GitHub Sponsors first (EXEC14)
 ok 142 - facade unlock() with no rail id: the "I already paid" quick pick, GitHub Sponsors first (EXEC14)
   ---
-  duration_ms: 0.564333
+  duration_ms: 0.480667
   type: 'test'
   ...
 # Subtest: EXEC14 order: panel [Get Zovo Pro, USD 19] [Pay with PayPal] [I already paid]; the paid pick lists Sponsors, key, other rails
 ok 143 - EXEC14 order: panel [Get Zovo Pro, USD 19] [Pay with PayPal] [I already paid]; the paid pick lists Sponsors, key, other rails
   ---
-  duration_ms: 1.617583
+  duration_ms: 0.943292
   type: 'test'
   ...
 # Subtest: Get Pro: Sponsors page by default; Stripe link gets a stable random install id; "" = not on sale
 ok 144 - Get Pro: Sponsors page by default; Stripe link gets a stable random install id; "" = not on sale
   ---
-  duration_ms: 1.558292
+  duration_ms: 0.817792
   type: 'test'
   ...
 # Subtest: requirePro: true when unlocked (and triggers rail refresh); explains with rail buttons when locked
 ok 145 - requirePro: true when unlocked (and triggers rail refresh); explains with rail buttons when locked
   ---
-  duration_ms: 0.709
+  duration_ms: 0.165708
   type: 'test'
   ...
 # Subtest: requirePro: "I already paid" then a license key unlocks and returns true
 ok 146 - requirePro: "I already paid" then a license key unlocks and returns true
   ---
-  duration_ms: 1.080542
+  duration_ms: 0.3335
   type: 'test'
   ...
 # Subtest: expired yearly key: locked, Renew page offered and opened
 ok 147 - expired yearly key: locked, Renew page offered and opened
   ---
-  duration_ms: 0.921792
+  duration_ms: 0.298625
   type: 'test'
   ...
 # Subtest: yearly key runs out while the editor stays open
 ok 148 - yearly key runs out while the editor stays open
   ---
-  duration_ms: 0.548959
+  duration_ms: 0.219417
   type: 'test'
   ...
 # Subtest: vscode:// license link asks first, then stores; declining stores nothing
 ok 149 - vscode:// license link asks first, then stores; declining stores nothing
   ---
-  duration_ms: 1.565292
+  duration_ms: 0.57475
   type: 'test'
   ...
 # Subtest: PRO1 compatibility: its PREFIX.payload.sig verifier accepts these keys
 ok 150 - PRO1 compatibility: its PREFIX.payload.sig verifier accepts these keys
   ---
-  duration_ms: 0.177959
+  duration_ms: 0.129167
   type: 'test'
   ...
 # Subtest: license.js and index.js make no network calls: no http/https/net/fetch
 ok 151 - license.js and index.js make no network calls: no http/https/net/fetch
   ---
-  duration_ms: 0.427208
+  duration_ms: 0.359375
   type: 'test'
   ...
 # Subtest: team licence: zovo-pro-team and zovo-pro + q=5 keys unlock every product and carry 5 seats
 ok 152 - team licence: zovo-pro-team and zovo-pro + q=5 keys unlock every product and carry 5 seats
   ---
-  duration_ms: 1.422583
+  duration_ms: 1.332
   type: 'test'
   ...
 # Subtest: EXEC14 panel text: tries, detail, the other Pro tools, the count, free stays free; no refund line, no How to buy
 ok 153 - EXEC14 panel text: tries, detail, the other Pro tools, the count, free stays free; no refund line, no How to buy
   ---
-  duration_ms: 0.443708
+  duration_ms: 0.3375
   type: 'test'
   ...
 # Subtest: CONV2 PayPal: steps modal, USD 19 and team USD 59 links with currency, transaction-id form prefilled
 ok 154 - CONV2 PayPal: steps modal, USD 19 and team USD 59 links with currency, transaction-id form prefilled
   ---
-  duration_ms: 0.551458
+  duration_ms: 0.5505
   type: 'test'
   ...
 # Subtest: CONV2 requirePro "Pay with PayPal" button runs the PayPal steps
 ok 155 - CONV2 requirePro "Pay with PayPal" button runs the PayPal steps
   ---
-  duration_ms: 0.797542
+  duration_ms: 0.229875
   type: 'test'
   ...
 # Subtest: CONV2 back from GitHub Sponsors: one message after blur+focus, Unlock runs the Sponsors rail; never twice
 ok 156 - CONV2 back from GitHub Sponsors: one message after blur+focus, Unlock runs the Sponsors rail; never twice
   ---
-  duration_ms: 10.753375
+  duration_ms: 8.082833
   type: 'test'
   ...
 # Subtest: CONV2 back-from-browser: silent when Pro already, or after 2 h
 ok 157 - CONV2 back-from-browser: silent when Pro already, or after 2 h
   ---
-  duration_ms: 0.432375
+  duration_ms: 0.602084
   type: 'test'
   ...
 # Subtest: CONV2 back from PayPal: offers the transaction-id form
 ok 158 - CONV2 back from PayPal: offers the transaction-id form
   ---
-  duration_ms: 0.415458
+  duration_ms: 0.490667
   type: 'test'
   ...
 # Subtest: CONV2 not a buyer yet: warning offers the tier page (arms the return message) and PayPal
 ok 159 - CONV2 not a buyer yet: warning offers the tier page (arms the return message) and PayPal
   ---
-  duration_ms: 0.605625
+  duration_ms: 0.381584
   type: 'test'
   ...
 # Subtest: CONV2 no GitHub sign-in in this editor: offers PayPal and the license key
 ok 160 - CONV2 no GitHub sign-in in this editor: offers PayPal and the license key
   ---
-  duration_ms: 0.433375
+  duration_ms: 0.414625
   type: 'test'
   ...
 # Subtest: CONV2 no network and no message on activation
 ok 161 - CONV2 no network and no message on activation
   ---
-  duration_ms: 0.323208
+  duration_ms: 0.353
   type: 'test'
   ...
 # Subtest: CONV2 sequence: PayPal return message, then Get Pro arms the Sponsors return message again
 ok 162 - CONV2 sequence: PayPal return message, then Get Pro arms the Sponsors return message again
   ---
-  duration_ms: 0.594666
+  duration_ms: 0.398166
   type: 'test'
   ...
 # Subtest: CARD1 panel order with card_buy_url (CONV3: See Zovo Pro, USD 19 once), GitHub Sponsors, PayPal, Enter a key
 ok 163 - CARD1 panel order with card_buy_url (CONV3: See Zovo Pro, USD 19 once), GitHub Sponsors, PayPal, Enter a key
   ---
-  duration_ms: 0.850209
+  duration_ms: 0.541792
   type: 'test'
   ...
 # Subtest: CARD1 Pay by card opens card_buy_url with the stable random install id; arms the return message
 ok 164 - CARD1 Pay by card opens card_buy_url with the stable random install id; arms the return message
   ---
-  duration_ms: 0.810333
+  duration_ms: 0.729292
   type: 'test'
   ...
 # Subtest: CARD1 Enter a key: a ZOVO1 key on the clipboard turns Pro on at once (offline), read only after the click
 ok 165 - CARD1 Enter a key: a ZOVO1 key on the clipboard turns Pro on at once (offline), read only after the click
   ---
-  duration_ms: 0.595
+  duration_ms: 0.472916
   type: 'test'
   ...
 # Subtest: CARD1 Enter a key: damaged key on the clipboard opens the input box with it; no key there opens the pick, key first
 ok 166 - CARD1 Enter a key: damaged key on the clipboard opens the input box with it; no key there opens the pick, key first
   ---
-  duration_ms: 0.991375
+  duration_ms: 0.568958
   type: 'test'
   ...
 # Subtest: CARD1 back from the card checkout: one message, "Enter a key" runs the key path; silent when Pro already
 ok 167 - CARD1 back from the card checkout: one message, "Enter a key" runs the key path; silent when Pro already
   ---
-  duration_ms: 1.63175
+  duration_ms: 1.257125
   type: 'test'
   ...
 # Subtest: CARD1 free path: no network, no clipboard read, no message on activation with the card rail on
 ok 168 - CARD1 free path: no network, no clipboard read, no message on activation with the card rail on
   ---
-  duration_ms: 0.28875
+  duration_ms: 0.171792
   type: 'test'
   ...
 # Subtest: CARD1 the Worker key (Stripe test mode) passes the same check the extension runs
 ok 169 - CARD1 the Worker key (Stripe test mode) passes the same check the extension runs
   ---
-  duration_ms: 0.073042
+  duration_ms: 0.064292
   type: 'test'
   ...
 # Subtest: CARD2 getPro with card_buy_url: one pick, 4 rows in order, title + one hint line; nothing opens until a pick
 ok 170 - CARD2 getPro with card_buy_url: one pick, 4 rows in order, title + one hint line; nothing opens until a pick
   ---
-  duration_ms: 0.271458
+  duration_ms: 0.222667
   type: 'test'
   ...
 # Subtest: CARD2 pick rows: card opens the tagged Worker link, Sponsors the tier, PayPal the steps, Enter a key the key path
 ok 171 - CARD2 pick rows: card opens the tagged Worker link, Sponsors the tier, PayPal the steps, Enter a key the key path
   ---
-  duration_ms: 0.521
+  duration_ms: 0.440584
   type: 'test'
   ...
 # Subtest: CARD2 surfaces: footer, panel, palette, support, pill, menu tag the card link; only [A-Za-z0-9_-], under 200
 ok 172 - CARD2 surfaces: footer, panel, palette, support, pill, menu tag the card link; only [A-Za-z0-9_-], under 200
   ---
-  duration_ms: 0.943667
+  duration_ms: 0.805958
   type: 'test'
   ...
 # Subtest: CARD2 the Pro panel keeps its 4 buttons; the trust line ends the text; Sponsors opens the tier with no pick
 ok 173 - CARD2 the Pro panel keeps its 4 buttons; the trust line ends the text; Sponsors opens the tier with no pick
   ---
-  duration_ms: 0.31475
+  duration_ms: 0.172167
   type: 'test'
   ...
 # Subtest: CARD2 without card_buy_url: getPro, payByCard and the panel are exactly CARD1/EXEC14 (no pick, no tag, no hint)
 ok 174 - CARD2 without card_buy_url: getPro, payByCard and the panel are exactly CARD1/EXEC14 (no pick, no tag, no hint)
   ---
-  duration_ms: 0.239084
+  duration_ms: 0.183583
   type: 'test'
   ...
 # Subtest: CARD2 activation: no network, no clipboard read, no message and no pick with the card rail on
 ok 175 - CARD2 activation: no network, no clipboard read, no message and no pick with the card rail on
   ---
-  duration_ms: 0.57875
+  duration_ms: 1.163042
   type: 'test'
   ...
 # Subtest: rate link: SELF_ID is this extension
 ok 176 - rate link: SELF_ID is this extension
   ---
-  duration_ms: 0.849417
+  duration_ms: 0.422125
   type: 'test'
   ...
 # Subtest: rate link: footer order is Rate, More free viewers, Sponsor, PayPal (when set), Hide
 ok 177 - rate link: footer order is Rate, More free viewers, Sponsor, PayPal (when set), Hide
   ---
-  duration_ms: 1.89725
+  duration_ms: 0.540833
   type: 'test'
   ...
 # Subtest: rate link: hover markdown starts with Rate
 ok 178 - rate link: hover markdown starts with Rate
   ---
-  duration_ms: 0.296
+  duration_ms: 0.080958
   type: 'test'
   ...
 # Subtest: rate link: a plain link, no new command and no prompt
 ok 179 - rate link: a plain link, no new command and no prompt
   ---
-  duration_ms: 2.10075
+  duration_ms: 0.696375
   type: 'test'
   ...
 # Subtest: rate link v2.2: in Cursor and other Open VSX editors, Rate opens the Open VSX reviews page
 ok 180 - rate link v2.2: in Cursor and other Open VSX editors, Rate opens the Open VSX reviews page
   ---
-  duration_ms: 0.39175
+  duration_ms: 0.669583
   type: 'test'
   ...
 # Subtest: rating: message and buttons
 ok 181 - rating: message and buttons
   ---
-  duration_ms: 1.797666
+  duration_ms: 0.819625
   type: 'test'
   ...
 # Subtest: rating: v2.1 constants (v2.2 keeps them)
 ok 182 - rating: v2.1 constants (v2.2 keeps them)
   ---
-  duration_ms: 0.281167
+  duration_ms: 0.102792
   type: 'test'
   ...
 # Subtest: rating: 2 files in 2 sessions 4 hours apart ask; 1 file does not
 ok 183 - rating: 2 files in 2 sessions 4 hours apart ask; 1 file does not
   ---
-  duration_ms: 0.859792
+  duration_ms: 0.377708
   type: 'test'
   ...
 # Subtest: rating v2.3: the 2nd good file 30 minutes or more after the first one asks, in any session
 ok 184 - rating v2.3: the 2nd good file 30 minutes or more after the first one asks, in any session
   ---
-  duration_ms: 0.363375
+  duration_ms: 0.154125
   type: 'test'
   ...
 # Subtest: rating clock: 23:50 and 00:10 (2 calendar days, 20 minutes) do not pass
 ok 185 - rating clock: 23:50 and 00:10 (2 calendar days, 20 minutes) do not pass
   ---
-  duration_ms: 0.293417
+  duration_ms: 0.11925
   type: 'test'
   ...
 # Subtest: rating clock: 09:00 and 15:00 on one day pass
 ok 186 - rating clock: 09:00 and 15:00 on one day pass
   ---
-  duration_ms: 0.926792
+  duration_ms: 0.771958
   type: 'test'
   ...
 # Subtest: rating clock v2.3: the span is 30 minutes, to the minute
 ok 187 - rating clock v2.3: the span is 30 minutes, to the minute
   ---
-  duration_ms: 0.314833
+  duration_ms: 0.300583
   type: 'test'
   ...
 # Subtest: rating v2.3: the span counts from the first good file ever; a window waits 2 minutes
 ok 188 - rating v2.3: the span counts from the first good file ever; a window waits 2 minutes
   ---
-  duration_ms: 0.206708
+  duration_ms: 0.195084
   type: 'test'
   ...
 # Subtest: rating: session list stays short and keeps the first session
 ok 189 - rating: session list stays short and keeps the first session
   ---
-  duration_ms: 0.772334
+  duration_ms: 0.754958
   type: 'test'
   ...
 # Subtest: rating: never after an error
 ok 190 - rating: never after an error
   ---
-  duration_ms: 0.63425
+  duration_ms: 0.746333
   type: 'test'
   ...
 # Subtest: rating: "Later" asks again one time, 7 days later
 ok 191 - rating: "Later" asks again one time, 7 days later
   ---
-  duration_ms: 1.099083
+  duration_ms: 1.466083
   type: 'test'
   ...
 # Subtest: rating: never more than 2 asks in all, whatever the answers
 ok 192 - rating: never more than 2 asks in all, whatever the answers
   ---
-  duration_ms: 17.656584
+  duration_ms: 13.624208
   type: 'test'
   ...
 # Subtest: rating: closing the message counts like "Later"
 ok 193 - rating: closing the message counts like "Later"
   ---
-  duration_ms: 0.577334
+  duration_ms: 0.136708
   type: 'test'
   ...
 # Subtest: rating: "Rate it" and "No thanks" end it
 ok 194 - rating: "Rate it" and "No thanks" end it
   ---
-  duration_ms: 2.391625
+  duration_ms: 2.179458
   type: 'test'
   ...
 # Subtest: rating: setting off, unfocused window, already asked in this session
 ok 195 - rating: setting off, unfocused window, already asked in this session
   ---
-  duration_ms: 0.385792
+  duration_ms: 0.073667
   type: 'test'
   ...
 # Subtest: rating: bad stored state is reset safely
 ok 196 - rating: bad stored state is reset safely
   ---
-  duration_ms: 0.47
+  duration_ms: 0.1695
   type: 'test'
   ...
 # Subtest: migration: a v2 state keeps its count, asks and answers
 ok 197 - migration: a v2 state keeps its count, asks and answers
   ---
-  duration_ms: 0.3175
+  duration_ms: 0.096917
   type: 'test'
   ...
 # Subtest: migration: a v2 user who said "No thanks" or was asked twice is never asked again
 ok 198 - migration: a v2 user who said "No thanks" or was asked twice is never asked again
   ---
-  duration_ms: 0.244917
+  duration_ms: 0.239334
   type: 'test'
   ...
 # Subtest: migration: v2 days count from the end of the newest v2 day
 ok 199 - migration: v2 days count from the end of the newest v2 day
   ---
-  duration_ms: 0.469084
+  duration_ms: 0.255333
   type: 'test'
   ...
 # Subtest: migration: a v2.2 state keeps its sessions, asks and answers
 ok 200 - migration: a v2.2 state keeps its sessions, asks and answers
   ---
-  duration_ms: 0.132333
+  duration_ms: 0.173375
   type: 'test'
   ...
 # Subtest: migration: v1 state keeps its answers
 ok 201 - migration: v1 state keeps its answers
   ---
-  duration_ms: 0.148834
+  duration_ms: 0.29075
   type: 'test'
   ...
 # Subtest: samples: files from the extension folder or its storage do not count
 ok 202 - samples: files from the extension folder or its storage do not count
   ---
-  duration_ms: 0.202375
+  duration_ms: 0.6905
   type: 'test'
   ...
 # Subtest: rating: fake clock only from the env variables, bounded
 ok 203 - rating: fake clock only from the env variables, bounded
   ---
-  duration_ms: 0.165416
+  duration_ms: 0.173667
   type: 'test'
   ...
 # Subtest: rating: review link points at this extension, in the store of the editor
 ok 204 - rating: review link points at this extension, in the store of the editor
   ---
-  duration_ms: 0.083875
+  duration_ms: 0.064166
   type: 'test'
   ...
 # Subtest: rating v2.2: the store comes from the editor (VS Code: Marketplace, others: Open VSX)
 ok 205 - rating v2.2: the store comes from the editor (VS Code: Marketplace, others: Open VSX)
   ---
-  duration_ms: 0.130583
+  duration_ms: 0.121834
   type: 'test'
   ...
 # Subtest: rating: manifest has an askForRating setting, default true
 ok 206 - rating: manifest has an askForRating setting, default true
   ---
-  duration_ms: 0.044542
+  duration_ms: 0.040833
   type: 'test'
   ...
 # Subtest: rating v2.3: wiring asks at the 2nd file 30 minutes after the 1st, never in a window's first 2 minutes
 ok 207 - rating v2.3: wiring asks at the 2nd file 30 minutes after the 1st, never in a window's first 2 minutes
   ---
-  duration_ms: 0.758708
+  duration_ms: 0.702625
   type: 'test'
   ...
 # Subtest: rating: wiring waits 3 s after the success; a failure in that time cancels the ask
 ok 208 - rating: wiring waits 3 s after the success; a failure in that time cancels the ask
   ---
-  duration_ms: 125.051292
+  duration_ms: 124.795167
   type: 'test'
   ...
 # Subtest: rating: wiring ignores walkthrough samples
 ok 209 - rating: wiring ignores walkthrough samples
   ---
-  duration_ms: 0.286834
+  duration_ms: 0.264459
   type: 'test'
   ...
 # Subtest: rating: wiring, a failure in the session blocks the ask; "Later" then 7 days
 ok 210 - rating: wiring, a failure in the session blocks the ask; "Later" then 7 days
   ---
-  duration_ms: 0.312208
+  duration_ms: 0.310917
   type: 'test'
   ...
 # Subtest: rating: wiring asks at most once a session
 ok 211 - rating: wiring asks at most once a session
   ---
-  duration_ms: 0.079667
+  duration_ms: 0.074792
   type: 'test'
   ...
 # Subtest: rating: wiring respects the setting, v1 and v2 answers and a missing globalState
 ok 212 - rating: wiring respects the setting, v1 and v2 answers and a missing globalState
   ---
-  duration_ms: 0.498125
+  duration_ms: 0.277
   type: 'test'
   ...
 # Subtest: rating: wiring never throws when VS Code calls fail
 ok 213 - rating: wiring never throws when VS Code calls fail
   ---
-  duration_ms: 0.819584
+  duration_ms: 0.132916
   type: 'test'
   ...
 # Subtest: rating v2.2: in Cursor (Open VSX), "Rate it" opens the Open VSX reviews page
 ok 214 - rating v2.2: in Cursor (Open VSX), "Rate it" opens the Open VSX reviews page
   ---
-  duration_ms: 0.292791
+  duration_ms: 0.115375
   type: 'test'
   ...
 # Subtest: rating v2.3: one window that stays open asks at the 2nd file 30 minutes on, then never again in it
 ok 215 - rating v2.3: one window that stays open asks at the 2nd file 30 minutes on, then never again in it
   ---
-  duration_ms: 0.226708
+  duration_ms: 0.152416
   type: 'test'
   ...
 # Subtest: rating v2.2: in a long window, a failure blocks its session and 24 hours, not the later sessions
 ok 216 - rating v2.2: in a long window, a failure blocks its session and 24 hours, not the later sessions
   ---
-  duration_ms: 0.268208
+  duration_ms: 0.085958
   type: 'test'
   ...
 # Subtest: rating v2.3: constants
 ok 217 - rating v2.3: constants
   ---
-  duration_ms: 0.035916
+  duration_ms: 0.0305
   type: 'test'
   ...
 # Subtest: rating v2.3: an ask with no answer may come back 1 day later; "Later" and closing wait 7 days
 ok 218 - rating v2.3: an ask with no answer may come back 1 day later; "Later" and closing wait 7 days
   ---
-  duration_ms: 0.078292
+  duration_ms: 0.068792
   type: 'test'
   ...
 # Subtest: rating v2.3: a message left in the bell is not answered; the next window may ask once more after 1 day
 ok 219 - rating v2.3: a message left in the bell is not answered; the next window may ask once more after 1 day
   ---
-  duration_ms: 86.805417
+  duration_ms: 86.371458
   type: 'test'
   ...
 # Subtest: rating v2.3: openReview() opens the review page of this editor and ends the ask; pickItem() names the store
 ok 220 - rating v2.3: openReview() opens the review page of this editor and ends the ask; pickItem() names the store
   ---
-  duration_ms: 0.359583
+  duration_ms: 0.325375
   type: 'test'
   ...
 # Subtest: rating: no network module and no telemetry in rate.js
 ok 221 - rating: no network module and no telemetry in rate.js
   ---
-  duration_ms: 0.322708
+  duration_ms: 0.342083
   type: 'test'
   ...
 # Subtest: REACH2 policy numbers; v2.3 stays the default
 ok 222 - REACH2 policy numbers; v2.3 stays the default
   ---
-  duration_ms: 0.038209
+  duration_ms: 0.043042
   type: 'test'
   ...
 # Subtest: REACH2 decide: 3 good files on 2 different days ask; 3 on one day or 2 on 2 days do not
 ok 223 - REACH2 decide: 3 good files on 2 different days ask; 3 on one day or 2 on 2 days do not
   ---
-  duration_ms: 0.143666
+  duration_ms: 0.14825
   type: 'test'
   ...
 # Subtest: REACH2 decide: never within 24 hours after a Pro panel (every policy)
 ok 224 - REACH2 decide: never within 24 hours after a Pro panel (every policy)
   ---
-  duration_ms: 0.095708
+  duration_ms: 0.098625
   type: 'test'
   ...
 # Subtest: REACH2 a v2.3 state gets its days from its session starts
 ok 225 - REACH2 a v2.3 state gets its days from its session starts
   ---
-  duration_ms: 0.04625
+  duration_ms: 0.0505
   type: 'test'
   ...
 # Subtest: REACH2 wiring: asks once at the 3rd good file on the 2nd day; no ask after a Pro panel; proPanel() blocks too
 ok 226 - REACH2 wiring: asks once at the 3rd good file on the 2nd day; no ask after a Pro panel; proPanel() blocks too
   ---
-  duration_ms: 0.358
+  duration_ms: 0.357625
   type: 'test'
   ...
 1..226
@@ -1365,4 +1365,4 @@ ok 226 - REACH2 wiring: asks once at the 3rd good file on the 2nd day; no ask af
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 1190.593
+# duration_ms 1176.320709
